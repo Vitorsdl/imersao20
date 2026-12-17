@@ -1,0 +1,5 @@
+GET http://localhost:3000/places?text=
+
+###
+GET http://localhost:3000/places?text=av governador valadares, betim, 1000
+

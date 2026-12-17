@@ -1,0 +1,5 @@
+Passos de execução
+- docker compose up - cmd 1
+- docker compose exec app bash - cmd 2
+  - npx prisma generate
+  - npm run start:dev
